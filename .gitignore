@@ -53,3 +53,21 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+.DS_Store
+__MACOSX/
+
+*.o
+*.out
+*.a
+*.dSYM/
+
+animate_server
+animate_client
+
+FIFO_C2S_*
+FIFO_S2C_*
+
+*.dat
+*.mp4
+*.log
